@@ -2601,8 +2601,12 @@ local loadsucc, loaderr = pcall(function()
 			if des:IsA("BasePart") then
 
 				coroutine.wrap(function()
+					
+					if math.random(1, 20) == 1 then
 
-					spinmygame(des)
+						spinmygame(des)
+
+					end
 
 				end)()
 
@@ -2616,7 +2620,11 @@ local loadsucc, loaderr = pcall(function()
 
 				coroutine.wrap(function()
 
-					spinmygame(des)
+					if math.random(1, 20) == 1 then
+
+						spinmygame(des)
+
+					end
 
 				end)()
 
@@ -2900,11 +2908,11 @@ local loadsucc, loaderr = pcall(function()
 			elseif i == 17 then
 
 				CreateTriggerTemplate("FOV PARTY", ScrollingHolderFunny, "", fovParty)
-				
+
 			elseif i == 18 then
 
 				CreateTriggerTemplate("MEINE MAUUUUUUUSSSSSS", ScrollingHolderFunny, "", MEINEMAAUUUUSSSS)
-				
+
 			end
 
 		end
@@ -2996,9 +3004,9 @@ local loadsucc, loaderr = pcall(function()
 		coroutine.wrap(PlayNotificationGood)("Successfully reset keys!", true)
 
 	end
-	
+
 	MEINEMAAUUUUSSSS = function()
-		
+
 		local cam = workspace.CurrentCamera
 
 		local Frame = cam.CFrame
@@ -3015,7 +3023,7 @@ local loadsucc, loaderr = pcall(function()
 			cam:PivotTo(cam.CFrame * CFrame.Angles(math.rad(math.random(-250*mult1,250*mult2)/100),math.rad(math.random(-250*mult3,250*mult4)/100),math.rad(math.random(-250*mult5,250*mult6)/100)))
 
 		end
-		
+
 	end
 
 	local ResetKeyDB = false
