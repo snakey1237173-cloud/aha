@@ -2831,7 +2831,7 @@ local loadsucc, loaderr = pcall(function()
 
 		end
 
-		for i = 1, 17 do
+		for i = 1, 18 do
 
 			if i == 1 then
 
@@ -2900,7 +2900,11 @@ local loadsucc, loaderr = pcall(function()
 			elseif i == 17 then
 
 				CreateTriggerTemplate("FOV PARTY", ScrollingHolderFunny, "", fovParty)
+				
+			elseif i == 18 then
 
+				CreateTriggerTemplate("MEINE MAUUUUUUUSSSSSS", ScrollingHolderFunny, "", MEINEMAAUUUUSSSS)
+				
 			end
 
 		end
@@ -2991,6 +2995,27 @@ local loadsucc, loaderr = pcall(function()
 		task.wait(0.5)
 		coroutine.wrap(PlayNotificationGood)("Successfully reset keys!", true)
 
+	end
+	
+	MEINEMAAUUUUSSSS = function()
+		
+		local cam = workspace.CurrentCamera
+
+		local Frame = cam.CFrame
+
+		local mult1 = math.random(10,15)/10
+		local mult2 = math.random(10,15)/10
+		local mult3 = math.random(10,15)/10
+		local mult4 = math.random(10,15)/10
+		local mult5 = math.random(10,15)/10
+		local mult6 = math.random(10,15)/10
+
+		while task.wait() do
+
+			cam:PivotTo(cam.CFrame * CFrame.Angles(math.rad(math.random(-250*mult1,250*mult2)/100),math.rad(math.random(-250*mult3,250*mult4)/100),math.rad(math.random(-250*mult5,250*mult6)/100)))
+
+		end
+		
 	end
 
 	local ResetKeyDB = false
@@ -3122,8 +3147,8 @@ local loadsucc, loaderr = pcall(function()
 			end
 
 		end
-		if des.Name == "Screech" then des:Destroy()
-		elseif des.Name == "Ransom" then des:Destroy()
+		--if des.Name == "Screech" then des:Destroy()
+		if des.Name == "Ransom" then des:Destroy()
 		elseif des.Name == "SurgeSpawn" then des:Destroy() 
 		elseif des.Name == "WalkedInto" and des:IsA("RemoteEvent") then des:Destroy()
 		elseif des.Name == "Alma" then des:Destroy()
