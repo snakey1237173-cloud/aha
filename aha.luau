@@ -67,7 +67,8 @@ local loadsucc, loaderr = pcall(function()
 
 		},
 
-		LiveEntites = workspace:WaitForChild("LiveEntities")
+		LiveEntites = workspace:WaitForChild("LiveEntities"),
+		MainGui = playerGui:WaitForChild("MainGui")
 
 	}
 
@@ -2601,7 +2602,7 @@ local loadsucc, loaderr = pcall(function()
 			if des:IsA("BasePart") then
 
 				coroutine.wrap(function()
-					
+
 					if math.random(1, 20) == 1 then
 
 						spinmygame(des)
@@ -2788,10 +2789,6 @@ local loadsucc, loaderr = pcall(function()
 			if i == 1 then
 
 				CreateInputTemplate("Speed","",100)
-
-			elseif i == 2 then
-
-				CreateInputTemplate("FOV","",120)
 
 			end
 
@@ -3061,7 +3058,7 @@ local loadsucc, loaderr = pcall(function()
 
 					if Part.Name ~= "Hitbox" then
 
-						Part.Transparency = 0.5
+						Part.Transparency = 1
 
 					end
 
@@ -3077,7 +3074,7 @@ local loadsucc, loaderr = pcall(function()
 
 					if Part.Name ~= "Hitbox" then
 
-						Part.Transparency = 0.5
+						Part.Transparency = 1
 
 					end
 
@@ -3155,8 +3152,8 @@ local loadsucc, loaderr = pcall(function()
 			end
 
 		end
-		--if des.Name == "Screech" then des:Destroy()
-		if des.Name == "Ransom" then des:Destroy()
+		if des.Name == "Screech" then des:Destroy()
+		elseif des.Name == "Ransom" then des:Destroy()
 		elseif des.Name == "SurgeSpawn" then des:Destroy() 
 		elseif des.Name == "WalkedInto" and des:IsA("RemoteEvent") then des:Destroy()
 		elseif des.Name == "Alma" then des:Destroy()
@@ -3172,11 +3169,19 @@ local loadsucc, loaderr = pcall(function()
 
 			--[[TBA: Sofa, Die blauen stühle Archives, Einkaufswagen Stairwell]]
 			--
-		elseif des.Name == "Locker_Large" or des.Name == "Wardrobe" or 	des.Name == "Backdoor_Wardrobe" or des.Name == "Toolshed" or string.find(des.Name,"HidingSpot%d") or des.Name == "Dumpster" or des.Name == "Bed" or des.Name == "CircularVent" then
+		elseif des.Name == "Locker_Large" or des.Name == "Wardrobe" or 	des.Name == "Backdoor_Wardrobe" or des.Name == "Toolshed" or string.find(des.Name,"HidingSpot%d") or des.Name == "Dumpster" or des.Name == "Bed" or des.Name == "CircularVent" or des.Name == "DoubleBed" or des.Name == "Regal_Couch" or des.Name == "Ladder" then
 
 			DisableAutoInteractforModel(des)
 
 		elseif des.Name == "ReviveRift" then
+
+			DisableAutoInteractforModel(des)
+
+		elseif des.Name == "ElevatorBreaker" then
+
+			DisableAutoInteractforModel(des)
+
+		elseif des.Name == "TrackLever" then
 
 			DisableAutoInteractforModel(des)
 
@@ -3361,6 +3366,20 @@ local loadsucc, loaderr = pcall(function()
 		end)()
 
 	end
+
+	coroutine.wrap(function()
+
+		while task.wait(1) do
+
+			if MainGui:FindFirstChild("Jumpscare") then
+
+				MainGui.Jumpscare.Visible = false
+
+			end
+
+		end
+
+	end)()
 
 	coroutine.wrap(function()
 
