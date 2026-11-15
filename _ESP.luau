@@ -86,7 +86,7 @@ ESP.ESPMalRoom = function(Room :Model)
 	UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 	UiStroke.Color = Color3.fromRGB(0, 0, 0)
 	UiStroke.Thickness = 1
-	
+
 	table.insert(ESP.ESPed,Highlight)
 	table.insert(ESP.ESPed,BillboardGui)
 
@@ -163,7 +163,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -235,7 +235,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -306,7 +306,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -377,7 +377,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -448,7 +448,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -519,7 +519,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -590,7 +590,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -731,7 +731,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -803,7 +803,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -874,7 +874,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -959,7 +959,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1050,7 +1050,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1121,78 +1121,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
-		table.insert(ESP.ESPed,Highlight)
-		table.insert(ESP.ESPed,BillboardGui)
 
-	elseif Thing.Name == "SnareBase" then
-
-		if Thing:FindFirstChild("Highlight") then return end
-
-		local Highlight = Instance.new("Highlight",Thing)
-		Highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
-		Highlight.FillColor = Color3.fromRGB(255, 0, 0)
-		Highlight.FillTransparency = 0.75
-		Highlight.OutlineTransparency = 0.25
-		Highlight.OutlineColor = Color3.fromRGB(177, 0, 0)
-
-		local BillboardGui = Instance.new("BillboardGui")
-		BillboardGui.Parent = Thing
-		BillboardGui.Size = UDim2.fromScale(2,1)
-		BillboardGui.AlwaysOnTop = true
-		BillboardGui.ClipsDescendants = false
-
-		local Text = Instance.new("TextLabel")
-		Text.Parent = BillboardGui
-		Text.Size = UDim2.fromScale(1,0.75)
-		Text.BackgroundTransparency = 1
-		Text.BorderSizePixel = 0
-		Text.TextColor3 = Color3.fromRGB(229, 0, 0)
-		Text.BorderColor3 = Color3.fromRGB(173, 0, 0)
-		Text.Text = "Snare"
-		Text.TextScaled = true
-		Text.Font = Enum.Font.Highway
-
-		local Studs = Instance.new("TextLabel")
-		Studs.Parent = BillboardGui
-		Studs.Size = UDim2.fromScale(1,0.5)
-		Studs.Position = UDim2.fromScale(0,0.75)
-		Studs.BackgroundTransparency = 1
-		Studs.BorderSizePixel = 0
-		Studs.TextColor3 = Color3.fromRGB(229, 0, 0)
-		Studs.BorderColor3 = Color3.fromRGB(173, 0, 0)
-		Studs.Text = "30"
-		Studs.TextScaled = true
-		Studs.Font = Enum.Font.Highway
-
-		local Running = true
-		local co = coroutine.create(function()
-
-			while Running do
-
-				task.wait(1)
-				local Distance = math.round((game.Players.LocalPlayer.Character:GetPivot().Position-Thing:GetPivot().Position).Magnitude)
-				Studs.Text = "["..tostring(Distance).."]"
-			end
-
-		end)
-		coroutine.resume(co)
-
-		Thing.Destroying:Connect(function()
-
-			Running = false
-
-		end)
-
-		local SizeConstraint = Instance.new("UITextSizeConstraint")
-		SizeConstraint.Parent = Text
-		SizeConstraint.MaxTextSize = 1
-
-		local UiStroke = Instance.new("UIStroke")
-		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
-		UiStroke.Color = Color3.fromRGB(0, 0, 0)
-		UiStroke.Thickness = 1
-		
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1263,7 +1192,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1346,7 +1275,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1417,7 +1346,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1488,7 +1417,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1559,7 +1488,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1630,7 +1559,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1701,7 +1630,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1783,7 +1712,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,ItemHigh)
 		table.insert(ESP.ESPed,BillboardGui)
@@ -1855,7 +1784,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -1933,7 +1862,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -2007,7 +1936,7 @@ ESP.ESPMalThing = function(Thing :Instance)
 		UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 		UiStroke.Color = Color3.fromRGB(0, 0, 0)
 		UiStroke.Thickness = 1
-		
+
 		table.insert(ESP.ESPed,Highlight)
 		table.insert(ESP.ESPed,BillboardGui)
 
@@ -2102,7 +2031,7 @@ ESP.ESPMalHoncho = function(Room :Model)
 						UiStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Contextual
 						UiStroke.Color = Color3.fromRGB(0, 0, 0)
 						UiStroke.Thickness = 1					
-						
+
 						table.insert(ESP.ESPed,Highlight)
 						table.insert(ESP.ESPed,BillboardGui)
 
@@ -2120,26 +2049,25 @@ ESP.ESPMalHoncho = function(Room :Model)
 end
 
 ESP.ESPChange = function(Enable :boolean)
-	
+
 	if Enable then
-		
+
 		for _, v in ESP.ESPed do
-			
+
 			v.Enabled = true
-			
+
 		end
-		
+
 	else
-		
+
 		for _, v in ESP.ESPed do
 
 			v.Enabled = false
 
 		end
-		
+
 	end
-	
+
 end
 
 return ESP
-
