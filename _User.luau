@@ -4,6 +4,8 @@ local player = Players.LocalPlayer
 
 local _User = {}
 
+print("Trying to load _User")
+
 _User.GetKey = function()
 	
 	local KeyComponment = "6cec01a0-e884-4dbe-bf80-af41d1286ab9"
@@ -47,6 +49,8 @@ _User.Miku = function()
 	return useMiku
 	
 end
+
+print("Loaded _User")
 
 return _User
 
