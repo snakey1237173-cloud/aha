@@ -1,3 +1,5 @@
+print("trying to load _ESP")
+
 local ESP = {}
 
 ESP.ESPed = {}
@@ -2069,5 +2071,7 @@ ESP.ESPChange = function(Enable :boolean)
 	end
 
 end
+
+print("Loaded _ESP")
 
 return ESP
