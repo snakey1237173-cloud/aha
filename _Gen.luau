@@ -1,3 +1,4 @@
+print("Trying to load _Gen")
 local _Gen = {}
 
 _Gen.generate = function()
@@ -739,5 +740,7 @@ _Gen.generate = function()
 	end)()
 
 end
+
+print("Loaded _Gen")
 
 return _Gen
