@@ -56,12 +56,6 @@ local loadsucc, loaderr = pcall(function()
 	local LDB = false
 	local useMikuGui = ahaScripts._User.Miku()
 
-	local MainGui = Instance.new("ScreenGui", playerGui)
-	MainGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
-	MainGui.Name = "aha Gui"
-	MainGui.IgnoreGuiInset = true
-	MainGui.ResetOnSpawn = false
-
 	local GameInfos = {
 
 		FloorInfo = {
@@ -74,9 +68,15 @@ local loadsucc, loaderr = pcall(function()
 		},
 
 		LiveEntites = workspace:WaitForChild("LiveEntities"),
-		MainGui = playerGui:WaitForChild("MainGui")
+		MainGui = playerGui:WaitForChild("MainUi")
 
 	}
+
+	local MainGui = Instance.new("ScreenGui", playerGui)
+	MainGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+	MainGui.Name = "aha Gui"
+	MainGui.IgnoreGuiInset = true
+	MainGui.ResetOnSpawn = false
 
 	if useMikuGui then
 
