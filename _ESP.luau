@@ -1,5 +1,3 @@
-print("trying to load _ESP")
-
 local ESP = {}
 
 ESP.ESPed = {}
