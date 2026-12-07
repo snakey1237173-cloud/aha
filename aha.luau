@@ -1,6 +1,3 @@
-print("Hello??????")
-warn("Working?????")
-
 local TextChatService = game:GetService("TextChatService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local UserInputService = game:GetService("UserInputService")
