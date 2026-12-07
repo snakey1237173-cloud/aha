@@ -68,7 +68,7 @@ local loadsucc, loaderr = pcall(function()
 		},
 
 		LiveEntites = workspace:WaitForChild("LiveEntities"),
-		MainGui = playerGui:WaitForChild("MainUi")
+		MainGui = playerGui:WaitForChild("MainUI")
 
 	}
 
