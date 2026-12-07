@@ -1,4 +1,3 @@
-print("Trying to load _Gen")
 local _Gen = {}
 
 _Gen.generate = function()
