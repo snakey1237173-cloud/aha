@@ -2705,9 +2705,9 @@ local loadsucc, loaderr = pcall(function()
 			end,
 
 		},
-		["P"] = {
+		["M"] = {
 
-			KeyCode = Enum.KeyCode.P,
+			KeyCode = Enum.KeyCode.M,
 			Input = HandleMouseLock,
 
 		},
@@ -2717,27 +2717,15 @@ local loadsucc, loaderr = pcall(function()
 			Input = TpDown,
 
 		},
-		["T"] = {
+		["Q"] = {
 
-			KeyCode = Enum.KeyCode.T,
+			KeyCode = Enum.KeyCode.Q,
 			Input = TpForward,
 
 		},
-		["U"] = {
+		["P"] = {
 
-			KeyCode = Enum.KeyCode.U,
-			Input = QickHeightTiny,
-
-		},
-		["O"] = {
-
-			KeyCode = Enum.KeyCode.O,
-			Input = QickHeightBig,
-
-		},
-		["G"] = {
-
-			KeyCode = Enum.KeyCode.G,
+			KeyCode = Enum.KeyCode.P,
 			Input = ESP,
 
 		},
@@ -2747,11 +2735,17 @@ local loadsucc, loaderr = pcall(function()
 			Input = InstantInteract,
 
 		},
-		["N"] = {
+		["O"] = {
 
-			KeyCode = Enum.KeyCode.N,
+			KeyCode = Enum.KeyCode.O,
 			Input = AutoInteract,
 
+		},
+		["L"] = {
+			
+			KeyCode = Enum.KeyCode.L,
+			Input = fling,
+			
 		}
 
 	}
@@ -2798,7 +2792,7 @@ local loadsucc, loaderr = pcall(function()
 
 			if i == 1 then
 
-				CreateTriggerTemplate("ESP", ScrollingHolderDoorsCheats, "G", ESP)
+				CreateTriggerTemplate("ESP", ScrollingHolderDoorsCheats, "P", ESP)
 
 			elseif i == 2 then
 
@@ -2806,15 +2800,15 @@ local loadsucc, loaderr = pcall(function()
 
 			elseif i == 3 then
 
-				CreateTriggerTemplate("Tp Forward", ScrollingHolderDoorsCheats, "T", TpForward)
+				CreateTriggerTemplate("Tp Forward", ScrollingHolderDoorsCheats, "Q", TpForward)
 
 			elseif i == 4 then
 
-				CreateTriggerTemplate("Qick Height Big", ScrollingHolderDoorsCheats, "O", QickHeightBig)
+				CreateTriggerTemplate("Qick Height Big", ScrollingHolderDoorsCheats, "", QickHeightBig)
 
 			elseif i == 5 then
 
-				CreateTriggerTemplate("Qick Height Reset", ScrollingHolderDoorsCheats, "U", QickHeightTiny)
+				CreateTriggerTemplate("Qick Height Reset", ScrollingHolderDoorsCheats, "", QickHeightTiny)
 
 			elseif i == 6 then
 
@@ -2822,7 +2816,7 @@ local loadsucc, loaderr = pcall(function()
 
 			elseif i == 7 then
 
-				CreateTriggerTemplate("Auto Interact", ScrollingHolderDoorsCheats, "N", AutoInteract)
+				CreateTriggerTemplate("Auto Interact", ScrollingHolderDoorsCheats, "O", AutoInteract)
 
 			elseif i == 8 then
 
@@ -2844,7 +2838,7 @@ local loadsucc, loaderr = pcall(function()
 
 			elseif i == 2 then
 
-				CreateTriggerTemplate("Fling", ScrollingHolderFunny, "", fling)
+				CreateTriggerTemplate("Fling", ScrollingHolderFunny, "L", fling)
 
 			elseif i == 3 then
 
